@@ -1,0 +1,38 @@
+# IOS26SKIN-Launcher
+
+A lightweight, high-efficiency Android home screen launcher inspired by iOS 26/27 Liquid Glass aesthetics, built in Kotlin and Jetpack Compose using the **Glasmio** UI framework.
+
+## ✨ Features
+
+* **Liquid Glass UI:** Real-time optical refraction, frosted translucency, and specular glass surfaces powered by Glasmio's AGSL shader pipeline.
+* **Lightweight Architecture:** Engineered for minimal memory footprint and smooth performance across mid-range and flagship Android devices.
+* **Native Launcher Integration:** Registered as a standard Android `HOME` launcher (`android.intent.category.HOME`).
+
+## 🛠️ Tech Stack
+
+* **Language:** Kotlin
+* **UI Toolkit:** Jetpack Compose
+* **Graphics & Shaders:** [Glasmio](https://github.com/NEORUAA/Glasmio) (`io.github.neoruaa.glasmio`) & Android AGSL (`RuntimeShader`)
+* **Build System:** Gradle (Kotlin DSL) / Android Studio
+
+## 📋 Requirements
+
+* **Minimum SDK:** Android 13 (API 33) or higher (required for AGSL `RuntimeShader` backdrop refraction)
+* **JDK:** Java 21
+* **IDE:** Android Studio (or Gradle CLI)
+
+## 🚀 Getting Started
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/bloodyromeo/IOS26SKIN-Launcher.git](https://github.com/bloodyromeo/IOS26SKIN-Launcher.git)
+   cd IOS26SKIN-Launcher
+
+🙏 Credits & Acknowledgments
+Original Framework Developer: Full credit to NEORUAA for creating and maintaining Glasmio (io.github.neoruaa.glasmio), which powers the Liquid Glass Jetpack Compose components, optical refraction, and AGSL shaders used in this launcher.
+
+📄 License
+Copyright 2026 BLOODYROMEO (Nallari Gowri Sankar)
+
+Licensed under the Apache License, Version 2.0. See the LICENSE file for full details.
+
