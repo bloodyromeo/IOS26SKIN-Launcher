@@ -14,3 +14,6 @@ dependencyResolutionManagement {
 }
 rootProject.name = "IOS26SKIN-Launcher"
 include(":app")
+include(":glasmio-core")
+include(":glasmio-icons")
+include(":glasmio-glass")
